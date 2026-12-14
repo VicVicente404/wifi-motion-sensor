@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Gravacoes de dados
+*.csv
+gravacao*
+
+# Arduino
+build/
+*.bin
+*.elf
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
